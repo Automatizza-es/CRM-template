@@ -1,0 +1,16 @@
+# Secretos: NUNCA se suben
+.env
+.env.local
+
+# Piezas descargadas: se reconstruyen solas con "npm install"
+node_modules/
+
+# Resultado del build
+.next/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Basura del sistema
+.DS_Store
+Thumbs.db
